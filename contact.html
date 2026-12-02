@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlas Voyages - Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">Atlas Voyages</a>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="offres.html">Offres</a>
+      <a href="contact.html">Contact</a>
+      <a href="equipe.html">L'équipe</a>
+    </nav>
+  </header>
+
+  <main class="contenu">
+    <h1>Contactez-nous</h1>
+    <p>Une question ou une réservation ? Écrivez-nous, nous vous répondons sous 24 h.</p>
+
+    <form class="formulaire" action="#" method="post">
+      <label for="nom">Nom</label>
+      <input type="text" id="nom" name="nom" required>
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="destination">Destination souhaitée</label>
+      <select id="destination" name="destination" required>
+        <option value="">-- Choisir --</option>
+        <option>Marrakech</option>
+        <option>Chefchaouen</option>
+        <option>Paris</option>
+        <option>Istanbul</option>
+        <option>Le Caire</option>
+        <option>Dubaï</option>
+      </select>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button class="bouton" type="submit">Envoyer</button>
+    </form>
+  </main>
+
+  <footer class="pied">
+    <p>Atlas Voyages - projet d'équipe</p>
+  </footer>
+</body>
+</html>
